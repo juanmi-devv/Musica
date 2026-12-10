@@ -20,7 +20,7 @@ public class Cancion {
         return artista;
     }
 
-    public int getDuracion() {
+    public int getDuracionSegundos() {
         return duracion;
     }
 }
