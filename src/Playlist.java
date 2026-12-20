@@ -53,7 +53,7 @@ public class Playlist {
      * y todas sus canciones.
      */
     public void mostrarPlaylist() {
-        System.out.println("Playlist: " + nombre);
+        System.out.println("Lista de reproduccion: " + nombre);
         for (Cancion c : canciones) {
             System.out.println("- " + c.getTitulo() + " (" + c.getArtista() + ") - " + c.getDuracionSegundos() + " s");
         }
