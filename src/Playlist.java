@@ -132,4 +132,17 @@ public class Playlist {
             }
         }
     }
+
+    /**
+     * Calcula la duración media de las canciones.
+     *
+     * @return la duración media en segundos, o 0 si la playlist está vacía
+     */
+    public double calcularDuracionMedia() {
+        if (canciones.isEmpty()) {
+            return 0;
+        }
+        double total = calcularDuracionTotal();
+        return total / canciones.size();
+    }
 }

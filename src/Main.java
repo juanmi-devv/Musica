@@ -41,5 +41,7 @@ public class Main {
 
         // Reto
         rock.mostrarCancionesDeArtista("Queen");
+        System.out.println("Duracion media: " + rock.calcularDuracionMedia());
+
     }
 }
